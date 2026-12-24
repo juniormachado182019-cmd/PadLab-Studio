@@ -2,9 +2,11 @@
 
 Aplicativo Android completo de **Live Worship Pads**, **Drum Pads**, **Multi-Layer SoundFont (`.sf2` / `.sf3`)**, **Controlador MIDI (USB OTG & Bluetooth LE)** e **Teclado Virtual interativo com nomes das notas e detecção de acordes em tempo real**.
 
-## 📥 Download do APK
+## 📥 Download Direto do APK
 
-Baixe o arquivo **`PadLabStudio.apk`** diretamente na aba [**Releases**](https://github.com/juniormachado182019-cmd/PadLab-Studio/releases/latest).
+👉 **[Baixar PadLabStudio.apk (17 MB — Android 8.0+)](https://github.com/juniormachado182019-cmd/PadLab-Studio/raw/main/dist/PadLabStudio.apk)**
+
+Você também encontra o link na aba [**Releases**](https://github.com/juniormachado182019-cmd/PadLab-Studio/releases/latest).
 
 - **Versão:** `v2.2.0`
 - **Android mínimo:** `8.0` (`API 26`)
